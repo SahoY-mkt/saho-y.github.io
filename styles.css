@@ -1,0 +1,308 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #2c3e50;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+}
+
+.nav-menu li {
+    margin: 0;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 20px 15px;
+    display: block;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+.nav-menu a:hover {
+    background-color: #34495e;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #f39c12;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #e67e22;
+}
+
+/* Era Sections */
+.era-section {
+    padding: 60px 20px;
+    margin-bottom: 0;
+}
+
+.era-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.era-section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 15px;
+}
+
+.era-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.era-text h3 {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.era-text h3:first-child {
+    margin-top: 0;
+}
+
+.era-text p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.era-text ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.era-text li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.era-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid #667eea;
+    position: sticky;
+    top: 100px;
+}
+
+.era-box h4 {
+    font-size: 14px;
+    color: #667eea;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.era-box h4:first-child {
+    margin-top: 0;
+}
+
+.era-box p {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .era-content {
+        grid-template-columns: 1fr;
+    }
+
+    .era-box {
+        position: relative;
+        top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    .nav-menu a {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .era-section h2 {
+        font-size: 28px;
+    }
+
+    .era-text h3 {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .era-section {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 0;
+    }
+
+    .nav-menu a {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .era-section h2 {
+        font-size: 22px;
+    }
+
+    .era-text h3 {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .era-section {
+        padding: 30px 15px;
+    }
+
+    .era-box {
+        padding: 20px;
+    }
+
+    .cta-button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
+
+/* Smooth transitions */
+a {
+    transition: all 0.3s ease;
+}
+
+/* Print styles */
+@media print {
+    .navbar {
+        position: static;
+    }
+
+    .era-box {
+        position: relative;
+        top: 0;
+    }
+}
